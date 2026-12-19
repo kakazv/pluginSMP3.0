@@ -1,0 +1,1 @@
+# pluginSMP3.0
